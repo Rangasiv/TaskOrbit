@@ -1,0 +1,1100 @@
+@charset "UTF-8";
+body {
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+}
+
+.taskorbit-container {
+    max-width: 500px;
+    margin: 60px auto;
+}
+
+.taskorbit-card {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.taskorbit-title {
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.taskorbit-subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.taskorbit-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.taskorbit-link {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* =========================================
+   TASKORBIT UNIQUE LOGIN PAGE
+   ========================================= */
+
+.login-page {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background:
+        radial-gradient(circle at 10% 15%, rgba(255, 105, 180, 0.55), transparent 30%),
+        radial-gradient(circle at 90% 20%, rgba(255, 20, 147, 0.45), transparent 32%),
+        radial-gradient(circle at 20% 90%, rgba(255, 182, 193, 0.35), transparent 30%),
+        radial-gradient(circle at 85% 85%, rgba(255, 0, 127, 0.40), transparent 30%),
+        linear-gradient(135deg, #2b061d, #8a1551, #d62976, #3b092d);
+}
+/* Background decoration */
+
+.orbit-bg {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+
+.orbit-bg-one {
+    width: 300px;
+    height: 300px;
+    top: -100px;
+    left: -100px;
+   background: rgba(255, 120, 170, 0.20);
+}
+
+
+.orbit-bg-two {
+    width: 350px;
+    height: 350px;
+    right: -120px;
+    bottom: -120px;
+   background: rgba(190, 120, 255, 0.18);
+}
+
+
+/* Orbit rings */
+
+.orbit-ring {
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+
+.orbit-ring-one {
+    width: 550px;
+    height: 550px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(25deg);
+}
+
+
+.orbit-ring-two {
+    width: 750px;
+    height: 750px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-25deg);
+}
+
+
+/* Login wrapper */
+
+.login-wrapper {
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+    position: relative;
+    z-index: 5;
+}
+
+
+/* Login card */
+
+.login-card {
+    background: rgba(255, 220, 238, 0.97);
+    padding: 25px 40px;
+    border-radius: 24px;
+
+    box-shadow:
+        0 30px 70px rgba(120, 0, 60, 0.35),
+        0 0 50px rgba(255, 80, 170, 0.35),
+        inset 0 0 25px rgba(255, 255, 255, 0.45);
+}
+
+
+/* Logo */
+
+.login-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #172554;
+}
+
+
+.orbit-logo {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #4f46e5, #0284c7);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+
+/* Heading */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.login-heading h1 {
+    margin-bottom: 8px;
+    color: #111827;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+.login-heading p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* Form */
+
+.login-form-group {
+    margin-bottom: 20px;
+}
+
+
+.login-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* Input */
+
+.login-input-wrapper {
+    position: relative;
+}
+
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6366f1;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.login-input-wrapper input {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px 0 45px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+    background: #f9fafb;
+}
+
+
+.login-input-wrapper input:focus {
+    background: white;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+
+/* Login button */
+
+.login-submit-btn {
+    width: 100%;
+    height: 52px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4f46e5, #0284c7);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+}
+
+
+.login-submit-btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* Register */
+
+.login-register {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+
+.login-register a {
+    margin-left: 5px;
+    color: #4f46e5;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+.login-register a:hover {
+    text-decoration: underline;
+}
+
+
+/* Footer */
+
+.login-footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e5e7eb;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+/* =========================================
+   TASKORBIT INDEX PAGE
+   ========================================= */
+
+.index-page {
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 10% 15%,
+            rgba(255, 105, 180, 0.55),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(255, 20, 147, 0.40),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 20% 90%,
+            rgba(255, 182, 193, 0.30),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #2b061d,
+            #8a1551,
+            #d62976,
+            #3b092d
+        );
+}
+
+
+/* Background glow */
+
+.index-glow {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    filter: blur(2px);
+
+}
+
+
+.index-glow-one {
+
+    width: 260px;
+
+    height: 260px;
+
+    top: -80px;
+
+    left: -80px;
+
+    background:
+        rgba(255, 182, 193, 0.22);
+
+}
+
+
+.index-glow-two {
+
+    width: 320px;
+
+    height: 320px;
+
+    right: -100px;
+
+    bottom: -100px;
+
+    background:
+        rgba(255, 20, 147, 0.20);
+
+}
+
+
+/* Main wrapper */
+
+.index-wrapper {
+
+    width: 100%;
+
+    max-width: 620px;
+
+    padding: 25px;
+
+    position: relative;
+
+    z-index: 5;
+
+}
+
+
+/* Card */
+
+.index-card {
+
+    text-align: center;
+
+    padding: 55px 45px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255, 220, 238, 0.97);
+
+    box-shadow:
+
+        0 30px 80px
+        rgba(70, 0, 40, 0.40),
+
+        0 0 55px
+        rgba(255, 80, 170, 0.30),
+
+        inset 0 0 30px
+        rgba(255, 255, 255, 0.45);
+
+}
+
+
+/* Logo */
+
+.index-logo {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-bottom: 35px;
+
+    font-size: 25px;
+
+    font-weight: 700;
+
+    color: #5c183f;
+
+}
+
+
+.index-logo-circle {
+
+    width: 52px;
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: white;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ff4f9a,
+            #d62976
+        );
+
+    box-shadow:
+
+        0 8px 22px
+        rgba(214, 41, 118, 0.35);
+
+}
+
+
+/* Main title */
+
+.index-title {
+
+    color: #3d1730;
+
+    font-size: 46px;
+
+    line-height: 1.15;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+}
+
+
+.index-title span {
+
+    display: block;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ff3f91,
+            #b620e0
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+}
+
+
+/* Subtitle */
+
+.index-subtitle {
+
+    color: #8e416b;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* Description */
+
+.index-description {
+
+    max-width: 480px;
+
+    margin: 0 auto 35px;
+
+    color: #70445d;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+}
+
+
+/* Buttons */
+
+.index-buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+}
+
+
+.index-login-btn,
+.index-register-btn {
+
+    min-width: 180px;
+
+    padding: 13px 28px;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+
+}
+
+
+/* Login */
+
+.index-login-btn {
+
+    color: white;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ff3f91,
+            #d62976
+        );
+
+    box-shadow:
+
+        0 8px 22px
+        rgba(214, 41, 118, 0.30);
+
+}
+
+
+.index-login-btn:hover {
+
+    color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+
+        0 12px 28px
+        rgba(214, 41, 118, 0.40);
+
+}
+
+
+/* Register */
+
+.index-register-btn {
+
+    color: #c02069;
+
+    border: 2px solid #e66a9f;
+
+    background:
+        rgba(255, 255, 255, 0.45);
+
+}
+
+
+.index-register-btn:hover {
+
+    color: white;
+
+    background: #d62976;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* Footer */
+
+.index-footer {
+
+    margin-top: 35px;
+
+    padding-top: 20px;
+
+    border-top:
+        1px solid
+        rgba(150, 50, 100, 0.15);
+
+    color: #9b5b7c;
+
+    font-size: 13px;
+
+}
+
+
+.index-footer span {
+
+    color: #e83e8c;
+
+    margin: 0 5px;
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .index-card {
+
+        padding: 40px 25px;
+
+    }
+
+    .index-title {
+
+        font-size: 36px;
+
+    }
+
+    .index-buttons {
+
+        flex-direction: column;
+
+    }
+
+    .index-login-btn,
+    .index-register-btn {
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* =========================================
+   TASKORBIT REGISTER PAGE
+   ========================================= */
+
+.register-card {
+    padding: 20px 40px !important;
+     
+}
+
+
+/* Role dropdown */
+
+.register-select {
+
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 40px 0 45px;
+
+    border: 1px solid #f0c6dc;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color: #5c183f;
+
+    background: #fff7fb;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+
+.register-select:focus {
+
+    background: white;
+
+    border-color: #e83e8c;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(232, 62, 140, 0.12);
+
+}
+
+
+/* Placeholder option */
+
+.register-select option:first-child {
+
+    color: #999;
+
+}
+
+
+/* Register button */
+
+.register-card .login-submit-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3f91,
+            #e83e8c,
+            #b620e0
+        );
+
+    box-shadow:
+        0 8px 25px
+        rgba(232, 62, 140, 0.35);
+
+}
+
+
+.register-card .login-submit-btn:hover {
+
+    box-shadow:
+        0 12px 30px
+        rgba(232, 62, 140, 0.45);
+
+}
+
+/* =========================================
+   TASK TABLE - PINK AESTHETIC
+   ========================================= */
+
+.table-responsive {
+    border-radius: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    box-shadow:
+        0 15px 35px rgba(160, 30, 100, 0.18),
+        0 0 25px rgba(255, 105, 180, 0.12);
+}
+
+.table-responsive::-webkit-scrollbar {
+    height: 6px;
+}
+
+.table-responsive::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.table-responsive::-webkit-scrollbar-thumb {
+    background: rgba(210, 40, 130, 0.6);
+    border-radius: 10px;
+}
+
+.table-responsive:hover::-webkit-scrollbar-thumb {
+    background: rgba(210, 40, 130, 0.9);
+}
+
+/* Table */
+
+.table {
+    margin-bottom: 0;
+    background: rgba(255, 235, 246, 0.92);
+}
+
+
+/* Table Header */
+
+.table thead th {
+    background: linear-gradient(
+        135deg,
+        #e83e8c,
+        #c21875
+    );
+
+    color: white;
+    border: none;
+
+    padding: 16px 14px;
+
+    font-weight: 700;
+}
+
+
+/* Table Body */
+
+.table tbody td {
+    background: rgba(255, 240, 248, 0.95);
+
+    color: #5c183f;
+
+    padding: 15px 14px;
+
+    border-color: rgba(255, 105, 180, 0.15);
+
+    vertical-align: middle;
+}
+
+
+/* Hover Effect */
+
+.table tbody tr {
+    transition: background 0.25s ease;
+}
+
+.table tbody tr:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.table tbody tr:hover td {
+    background: #ffe1ef;
+}
+
+/* Task Title */
+
+.table tbody td strong {
+    color: #a4145d;
+}
+
+
+/* Story Points */
+
+.table .badge {
+    min-width: 34px;
+    padding: 7px 10px;
+
+    font-size: 13px;
+
+    box-shadow:
+        0 4px 12px rgba(232, 62, 140, 0.25);
+}
+
+
+/* Edit Button */
+
+.table .btn-outline-primary {
+    border-color: #e83e8c;
+    color: #c21875;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.table .btn-outline-primary:hover {
+    background: #e83e8c;
+    border-color: #e83e8c;
+    color: white;
+
+    box-shadow:
+        0 5px 15px rgba(232, 62, 140, 0.3);
+}
+
+
+/* Delete Button */
+
+.table .btn-outline-danger {
+    border-color: #ff6b9d;
+    color: #d6336c;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.table .btn-outline-danger:hover {
+    background: #d6336c;
+    border-color: #d6336c;
+    color: white;
+
+    box-shadow:
+        0 5px 15px rgba(214, 51, 108, 0.3);
+}
+
+/* =========================================
+   TASK HOME PAGE LAYOUT
+   ========================================= */
+
+.task-home-card {
+    min-height: 700px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: visible;
+}
+
+
+/* Keep task content in normal position */
+
+.task-home-card .table-responsive {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    overflow-x: scroll !important;
+    overflow-y: hidden;
+	
+    margin-top: 10px;
+}
+
+.task-home-card .table {
+    min-width: 1000px;
+}
+
+
+/* Don't let table hover move anything */
+
+.task-home-card .table tbody tr:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+
+/* Keep Logout in its position */
+
+.task-home-card .login-register {
+    display: inline-block;
+    margin-top: 25px;
+}
+
+
+/* Footer stays at the bottom */
+
+.task-home-card .login-footer {
+    width: 100%;
+    margin-top: 20px;
+    padding: 0;
+    text-align: center;
+    align-self: center;
+}
+
+.create-task-card{
+	width: 90%;
+	max-width: 1200px;
+	min-height:450px;
+	display:flex;
+	flex-direction: column;
+	overflow: hidden;
+	box-sizing:border-box;
+}
+
+.create-task-card{
+	 padding-top:5px 40px !important;
+	  
+	 
+}
+
+.create-task-card .login-logo {
+    margin-bottom: 5px;
+}
+
+.create-task-card .login-title {
+    margin-bottom: 3px;
+}
+
+.create-task-card .login-subtitle {
+    margin-bottom: 10px;
+}
+
+.create-task-card .mb-3 {
+    margin-bottom: 6px !important;
+}
+
+.create-task-card .mb-4 {
+    margin-bottom: 8px !important;
+}
+
+.create-task-card .login-register {
+    margin-top: 6px;
+}
+
+.create-task-card .login-footer {
+    margin-top: 6px;
+    padding-top: 5px;
+}
+
+.create-task-card .login-input-wrapper textarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 110px;
+}
+
+
+/* More Compact Register Card */
+.login-page .register-card {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+}
+
+.login-page .register-card .login-logo {
+    margin-bottom: 10px !important;
+}
+
+.login-page .register-card .login-title {
+    margin-bottom: 3px !important;
+}
+
+.login-page .register-card .login-subtitle {
+    margin-bottom: 10px !important;
+}
+
+.login-page .register-card .login-register {
+    margin-top: 8px !important;
+}
+
+.login-page .register-card .login-footer {
+    margin-top: 8px !important;
+    padding-top: 6px !important;
+}
+
+.login-page .register-card {
+    padding: 8px 25px !important;
+    width: 420px !important;
+}
